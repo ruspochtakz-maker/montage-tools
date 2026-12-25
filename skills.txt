@@ -1,0 +1,14 @@
+# репозиторий  проверенный коммит  папка(и) для загрузки ("." = всё)
+greensock/gsap-skills aed9cfd3277740755f6bfc1155c7aa645403b760 .
+remotion-dev/skills 2d814248b8204fd4ee081ec67a8d334f020a3b88 .
+artemnovitckii/claude-animation-skills e225238a715e5533c0c8f1579eb159a2b849760a .
+patch-gg/pixelfx 5294518ce7c72e48b6100a744596e0acf57f2826 .
+remi-kailli/blender-procedural-animation-skill 16b6356e1cfce6bfeaebd9803567fe7d3910c2fa .
+systoai-design/astra-animation a98742e1ba8f0e2a7da9d93cea3e846b8619a0f3 .
+CharlieDreemur/Anyone3D d018c7d8dbb6cc97aa5fa71e345fc4a360fb877c .
+browser-use/video-use 43cfc566833548093455c9d4a46bd69913b7e552 .
+bradautomates/claude-video 03ceb42f7fa2c4439aca01752118044baabffb8f .
+lemomo-ai/lemo-opuscar 439b98af08b04400f8fd8a8dd19cd773c0c96532 .
+heygen-com/hyperframes f2bb82f406e30f74bb3c27c8ccd3cbf57d8093a7 skills
+Prithvi-Web/cinematic-city-blender e507bb439a4e7f8b549265dad5738ed6b8b5b3d0 .
+shihaanhussain/odysseus 3370b3ab99e93d9137a5f9d9edcd7af4a65202a0 plugin/skills/odysseus
